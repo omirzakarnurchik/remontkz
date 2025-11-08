@@ -1,0 +1,15 @@
+{
+  "short_name": "RemontKZ",
+  "name": "RemontKZ",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#f6f7fb"
+}
